@@ -1,0 +1,55 @@
+# SPATCH - Spatial Transcriptomics Benchmarking Dependencies
+# Compatible with Python 3.8+
+
+# Core scientific computing
+numpy>=1.21.0,<2.0.0
+pandas>=1.3.0
+scipy>=1.7.0
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Single-cell and spatial transcriptomics
+scanpy>=1.9.0
+anndata>=0.8.0
+squidpy>=1.2.0
+scvi-tools>=0.20.0
+
+# Image processing and registration
+opencv-python-headless>=4.5.0
+SimpleITK>=2.1.0
+tifffile>=2021.7.0
+scikit-image>=0.19.0
+Pillow>=8.0.0
+
+# Geospatial operations
+geopandas>=0.10.0
+shapely>=1.8.0
+
+# Machine learning
+scikit-learn>=1.0.0
+torch>=1.10.0
+
+# Cell annotation tools
+tangram-sc>=1.0.0
+celltypist>=1.0.0
+tacco>=0.2.0
+
+# Spatial clustering
+cellcharter>=0.2.0
+scArches>=0.5.0
+
+# File I/O
+h5py>=3.0.0
+pyarrow>=6.0.0
+xmltodict>=0.12.0
+
+# Stereo-seq support (optional - uncomment if needed)
+# stereopy>=0.12.0
+
+# Jupyter support
+jupyter>=1.0.0
+jupyterlab>=3.0.0
+ipywidgets>=7.6.0
+
+# Utilities (standard library, listed for clarity)
+# glob, os, functools, collections - built-in
